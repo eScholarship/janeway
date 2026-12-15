@@ -17,10 +17,8 @@ from django.conf import settings
 from django.contrib.auth import logout
 from django.contrib import messages
 from django.template.loader import get_template
-<<<<<<< HEAD
 from django.db.models import Q
 from django.http import JsonResponse, QueryDict
-=======
 from django.db.models import (
     Case,
     IntegerField,
@@ -31,7 +29,6 @@ from django.db.models import (
 )
 from django.db.models.functions import Coalesce
 from django.http import JsonResponse
->>>>>>> 0e8b9e7e0 (perf: rank organization search on names in a single query)
 from django.forms.models import model_to_dict
 from django.shortcuts import reverse
 from django.utils import timezone

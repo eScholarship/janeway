@@ -10,12 +10,9 @@ from django.shortcuts import reverse
 from django.test import TestCase, override_settings
 from django.contrib.sessions.backends.db import SessionStore
 
-<<<<<<< HEAD
 from core import logic
 from utils import models as utils_models
-=======
 from core import logic, models
->>>>>>> 0e8b9e7e0 (perf: rank organization search on names in a single query)
 from utils.testing import helpers
 
 
